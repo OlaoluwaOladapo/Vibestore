@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Soft-pink T-shirt with a smiling daisy and a tiny details serif print">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#FFE2EC"/><stop offset="0.52" stop-color="#FFC9DC"/><stop offset="1" stop-color="#F0A6C0"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="360" fill="#D7F26B" opacity="0.6"/>
+  <ellipse cx="600" cy="992" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#5B2EFF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#D7F26B" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#5B2EFF" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#D7F26B" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 502 292 Q 600 370 698 292 L 825 328 L 990 452 L 912 602 L 806 536 L 818 902 Q 600 952 382 902 L 394 536 L 288 602 L 210 452 L 375 328 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 406 566 Q 432 600 460 612 M 794 566 Q 768 600 740 612" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 886 562 L 936 486 M 314 562 L 264 486" fill="none" stroke="#14110F" stroke-opacity="0.16" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 410 880 Q 600 926 790 880" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 486 917 Q 600 934 714 917" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 292 Q 600 370 698 292 Q 600 336 502 292 Z" fill="#F0A6C0" opacity="0.72"/>
+    <path d="M 492 294 Q 600 382 708 294" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 298 Q 600 378 700 298" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 432)">
+        <text x="0" y="4" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="18" letter-spacing="6" fill="#14110F">LOOK CLOSER</text>
+        <g transform="translate(0 96)">
+          <g fill="#FFF8EE" stroke="#14110F" stroke-width="5">
+            <ellipse cx="0" cy="-42" rx="17" ry="32"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(45)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(90)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(135)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(180)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(225)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(270)"/>
+            <ellipse cx="0" cy="-42" rx="17" ry="32" transform="rotate(315)"/>
+          </g>
+          <circle r="32" fill="#D7F26B" stroke="#14110F" stroke-width="6"/>
+          <circle cx="-10" cy="-4" r="4.5" fill="#14110F"/>
+          <circle cx="10" cy="-4" r="4.5" fill="#14110F"/>
+          <path d="M -11 10 Q 0 22 11 10" fill="none" stroke="#14110F" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <text x="0" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="64" fill="#14110F">tiny details</text>
+        <text x="0" y="236" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="15" letter-spacing="3" fill="#5B2EFF">WORTH A SECOND LOOK</text>
+        <path transform="rotate(0 132 -10)" d="M 132 -28 Q 134.88 -12.879999999999999 150 -10 Q 134.88 -7.12 132 8 Q 129.12 -7.12 114 -10 Q 129.12 -12.879999999999999 132 -28 Z" fill="#5B2EFF" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -138.0 164.0 L -134.2 172.8 L -124.7 173.7 L -131.9 180.0 L -129.8 189.3 L -138.0 184.4 L -146.2 189.3 L -144.1 180.0 L -151.3 173.7 L -141.8 172.8 Z" fill="#5B2EFF" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+  </g>
+  
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Ink-black long-sleeve T-shirt with a lime crescent moon and Night Shift print">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#383449"/><stop offset="0.52" stop-color="#221F2C"/><stop offset="1" stop-color="#121018"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="392" fill="#CDEBFF" opacity="0.6"/>
+  <ellipse cx="600" cy="986" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#D7F26B" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#D7F26B" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#9ED8FF" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 504 292 Q 600 368 696 292 L 812 330 L 958 560 L 1002 816 L 920 850 L 840 646 L 804 536 L 816 902 Q 600 950 384 902 L 396 536 L 360 646 L 280 850 L 198 816 L 242 560 L 388 330 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 410 566 Q 434 600 462 612 M 790 566 Q 766 600 738 612" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 988 794 L 930 824 M 212 794 L 270 824" fill="none" stroke="#14110F" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 892 790 L 818 612 M 308 790 L 382 612" fill="none" stroke="#14110F" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 414 882 Q 600 926 786 882" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 486 916 Q 600 934 714 916" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 292 Q 600 370 698 292 Q 600 336 502 292 Z" fill="#121018" opacity="0.72"/>
+    <path d="M 492 294 Q 600 382 708 294" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 298 Q 600 378 700 298" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 424)">
+        <text x="0" y="2" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="17" letter-spacing="6" fill="#D7F26B">OPEN LATE</text>
+        <text x="0" y="86" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="92" letter-spacing="2" fill="#FFF8EE">NIGHT</text>
+        <text x="0" y="166" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="92" letter-spacing="2" fill="#D7F26B">SHIFT</text>
+        <mask id="crescent" maskUnits="userSpaceOnUse" x="-120" y="170" width="240" height="140">
+          <circle cx="-26" cy="238" r="52" fill="#FFFFFF"/>
+          <circle cx="10" cy="216" r="46" fill="#000000"/>
+        </mask>
+        <rect x="-120" y="170" width="240" height="140" fill="#D7F26B" mask="url(#crescent)"/>
+        <path transform="rotate(0 74 214)" d="M 74 190 Q 77.84 210.16 98 214 Q 77.84 217.84 74 238 Q 70.16 217.84 50 214 Q 70.16 210.16 74 190 Z" fill="#FFF8EE" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path transform="rotate(0 122 250)" d="M 122 235 Q 124.4 247.6 137 250 Q 124.4 252.4 122 265 Q 119.6 252.4 107 250 Q 119.6 247.6 122 235 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -112.0 201.0 L -107.9 210.4 L -97.7 211.4 L -105.4 218.1 L -103.2 228.1 L -112.0 222.9 L -120.8 228.1 L -118.6 218.1 L -126.3 211.4 L -116.1 210.4 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -74.0 176.0 L -71.3 182.3 L -64.5 182.9 L -69.6 187.4 L -68.1 194.1 L -74.0 190.6 L -79.9 194.1 L -78.4 187.4 L -83.5 182.9 L -76.7 182.3 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M -140 286 Q 0 258 140 286" fill="none" stroke="#FFF8EE" stroke-opacity="0.45" stroke-width="4" stroke-linecap="round" stroke-dasharray="4 12"/>
+      </g>
+  </g>
+  <rect x="0" y="0" width="1200" height="1200" fill="none"/>
+</svg>

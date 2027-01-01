@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Electric-violet oversized T-shirt with a cream and lime Main Character print">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#8466FF"/><stop offset="0.52" stop-color="#5B2EFF"/><stop offset="1" stop-color="#431EC9"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="392" fill="#FFD5C4" opacity="0.6"/>
+  <ellipse cx="600" cy="992" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#D7F26B" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#D7F26B" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#FF7A4D" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 492 286 Q 600 362 708 286 L 846 320 L 1012 520 L 928 690 L 824 608 L 834 902 Q 600 952 366 902 L 376 608 L 272 690 L 188 520 L 354 320 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 394 628 Q 424 660 456 670 M 806 628 Q 776 660 744 670" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 986 542 L 922 676 M 214 542 L 278 676" fill="none" stroke="#14110F" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 396 882 Q 600 932 804 882" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 474 917 Q 600 936 726 917" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 286 Q 600 364 698 286 Q 600 330 502 286 Z" fill="#431EC9" opacity="0.72"/>
+    <path d="M 492 288 Q 600 376 708 288" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 292 Q 600 372 700 292" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 430)">
+        <path transform="rotate(0 -164 -18)" d="M -164 -52 Q -158.56 -23.44 -130 -18 Q -158.56 -12.559999999999999 -164 16 Q -169.44 -12.559999999999999 -198 -18 Q -169.44 -23.44 -164 -52 Z" fill="#D7F26B" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+        <path transform="rotate(0 168 44)" d="M 168 18 Q 172.16 39.84 194 44 Q 172.16 48.16 168 70 Q 163.84 48.16 142 44 Q 163.84 39.84 168 18 Z" fill="#D7F26B" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M 146.0 -71.0 L 151.7 -57.8 L 166.0 -56.5 L 155.2 -47.0 L 158.3 -33.0 L 146.0 -40.3 L 133.7 -33.0 L 136.8 -47.0 L 126.0 -56.5 L 140.3 -57.8 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M -146.0 50.0 L -141.7 60.0 L -130.8 61.1 L -139.0 68.3 L -136.6 78.9 L -146.0 73.4 L -155.4 78.9 L -153.0 68.3 L -161.2 61.1 L -150.3 60.0 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <text x="0" y="62" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="122" letter-spacing="-6" fill="#FFF8EE" stroke="#14110F" stroke-width="4">MAIN</text>
+        <text x="0" y="140" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="55" letter-spacing="1" fill="#D7F26B" stroke="#14110F" stroke-width="4">CHARACTER</text>
+        <text x="0" y="204" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="49" fill="#FFF8EE">energy, on purpose.</text>
+        <path d="M -118 224 Q 0 244 118 224" fill="none" stroke="#D7F26B" stroke-width="6" stroke-linecap="round" stroke-dasharray="4 12"/>
+      </g>
+  </g>
+  
+</svg>

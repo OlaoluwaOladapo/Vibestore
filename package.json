@@ -1,0 +1,37 @@
+{
+  "name": "vibestore",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VibeStore — single-vendor, AI-enabled commerce platform (web, mobile, API, admin).",
+  "license": "UNLICENSED",
+  "packageManager": "npm@11.21.3",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "db:start": "node scripts/dev-db.mjs start",
+    "db:stop": "node scripts/dev-db.mjs stop",
+    "db:generate": "npm run generate -w @vibestore/db",
+    "db:migrate": "npm run migrate -w @vibestore/db",
+    "db:seed": "npm run seed -w @vibestore/db",
+    "db:reset": "npm run reset -w @vibestore/db",
+    "setup": "npm install && npm run db:generate && npm run build -w @vibestore/shared && npm run build -w @vibestore/db && npm run build -w @vibestore/api-client",
+    "bootstrap:db": "node scripts/bootstrap-db.mjs",
+    "format": "prettier --write \"**/*.{ts,tsx,css,md,json}\""
+  },
+  "devDependencies": {
+    "embedded-postgres": "17.12.0-beta.19",
+    "prettier": "^3.6.2",
+    "turbo": "^2.5.8",
+    "typescript": "5.9.3"
+  }
+}

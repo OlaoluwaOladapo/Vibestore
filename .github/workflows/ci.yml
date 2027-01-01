@@ -1,0 +1,138 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Typecheck, unit tests and builds
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      # Build-time placeholders only — no real secrets are used in CI.
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/vibestore?schema=public
+      JWT_ACCESS_SECRET: ci-only-access-secret-0123456789abcdef
+      JWT_REFRESH_SECRET: ci-only-refresh-secret-0123456789abcdef
+      AI_PROVIDER: grounded
+      PAYMENT_PROVIDER: mock
+      API_INTERNAL_URL: http://localhost:4000/api
+      NEXT_PUBLIC_API_BASE_URL: /api
+      NEXT_PUBLIC_SITE_URL: http://localhost:3000
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build shared packages
+        run: |
+          npm run build -w @vibestore/shared
+          npm run build -w @vibestore/db
+          npm run build -w @vibestore/api-client
+
+      - name: Build API and web
+        run: |
+          npm run build -w @vibestore/api
+          npm run build -w @vibestore/web
+
+      - name: Typecheck all workspaces
+        run: |
+          npm run typecheck -w @vibestore/shared
+          npm run typecheck -w @vibestore/db
+          npm run typecheck -w @vibestore/api-client
+          npm run typecheck -w @vibestore/api
+          npm run typecheck -w @vibestore/web
+          npm run typecheck -w @vibestore/mobile
+
+      - name: Unit tests
+        run: |
+          npm test -w @vibestore/shared
+          npm test -w @vibestore/api
+          npm test -w @vibestore/web
+
+  smoke:
+    name: API smoke test against PostgreSQL
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: vibestore
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d vibestore"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 12
+    env:
+      NODE_ENV: development
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/vibestore?schema=public
+      JWT_ACCESS_SECRET: ci-only-access-secret-0123456789abcdef
+      JWT_REFRESH_SECRET: ci-only-refresh-secret-0123456789abcdef
+      JWT_ACCESS_TTL: 15m
+      JWT_REFRESH_TTL_DAYS: 30
+      COOKIE_SECURE: "false"
+      AI_PROVIDER: grounded
+      PAYMENT_PROVIDER: mock
+      CORS_ORIGINS: http://localhost:3000
+      WEB_URL: http://localhost:3000
+      API_PORT: 4000
+      # Ephemeral CI-only database: password used by the seed and smoke script.
+      SEED_DEMO_PASSWORD: ci-only-demo-password-2026
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build shared packages and API
+        run: |
+          npm run build -w @vibestore/shared
+          npm run build -w @vibestore/db
+          npm run build -w @vibestore/api-client
+          npm run build -w @vibestore/api
+
+      - name: Sync schema and seed demo data
+        working-directory: packages/db
+        run: |
+          npx prisma db push --skip-generate
+          npx tsx prisma/seed.ts
+
+      - name: Start API and run smoke script
+        run: |
+          npm run start -w @vibestore/api > api.log 2>&1 &
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:4000/api/health > /dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://localhost:4000/api/health
+          set +e
+          node scripts/smoke-api.mjs
+          status=$?
+          if [ $status -ne 0 ]; then
+            echo '--- API log ---'
+            cat api.log
+            exit $status
+          fi
+          tail -n 20 api.log

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Ecru oversized T-shirt with a bold abstract arc print in violet, coral, lime and sky">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#FAF3E7"/><stop offset="0.52" stop-color="#F0E5D3"/><stop offset="1" stop-color="#D9CAB3"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="392" fill="#FFD5C4" opacity="0.6"/>
+  <ellipse cx="600" cy="992" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#5B2EFF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#9ED8FF" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#5B2EFF" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 492 286 Q 600 362 708 286 L 846 320 L 1012 520 L 928 690 L 824 608 L 834 902 Q 600 952 366 902 L 376 608 L 272 690 L 188 520 L 354 320 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 394 628 Q 424 660 456 670 M 806 628 Q 776 660 744 670" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 986 542 L 922 676 M 214 542 L 278 676" fill="none" stroke="#14110F" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 396 882 Q 600 932 804 882" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 474 917 Q 600 936 726 917" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 286 Q 600 364 698 286 Q 600 330 502 286 Z" fill="#D9CAB3" opacity="0.72"/>
+    <path d="M 492 288 Q 600 376 708 288" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 292 Q 600 372 700 292" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 428)">
+        <clipPath id="arcClip"><rect x="-176" y="-8" width="352" height="286" rx="30"/></clipPath>
+        <rect x="-176" y="-8" width="352" height="286" rx="30" fill="#14110F"/>
+        <g clip-path="url(#arcClip)">
+          <circle cx="0" cy="278" r="252" fill="#5B2EFF"/>
+          <circle cx="0" cy="278" r="198" fill="#FF7A4D"/>
+          <circle cx="0" cy="278" r="144" fill="#D7F26B"/>
+          <circle cx="0" cy="278" r="92" fill="#9ED8FF"/>
+          <circle cx="0" cy="278" r="42" fill="#FFF8EE"/>
+          <circle cx="-154" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="-138" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="-122" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="-106" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="-90" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="-154" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="-138" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="-122" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="-106" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="-90" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="-154" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="-138" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="-122" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="-106" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="-90" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="-154" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="-138" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="-122" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="-106" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="-90" cy="60" r="3.4" fill="#FFF8EE"/>
+          <circle cx="98" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="114" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="130" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="146" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="162" cy="12" r="3.4" fill="#FFF8EE"/><circle cx="98" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="114" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="130" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="146" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="162" cy="28" r="3.4" fill="#FFF8EE"/><circle cx="98" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="114" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="130" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="146" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="162" cy="44" r="3.4" fill="#FFF8EE"/><circle cx="98" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="114" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="130" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="146" cy="60" r="3.4" fill="#FFF8EE"/><circle cx="162" cy="60" r="3.4" fill="#FFF8EE"/>
+          <path transform="rotate(0 126 44)" d="M 126 24 Q 129.2 40.8 146 44 Q 129.2 47.2 126 64 Q 122.8 47.2 106 44 Q 122.8 40.8 126 24 Z" fill="#FFF8EE" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        </g>
+        <rect x="-176" y="-8" width="352" height="286" rx="30" fill="none" stroke="#14110F" stroke-width="10"/>
+        <rect x="-176" y="290" width="130" height="36" rx="18" fill="#14110F"/>
+        <text x="-111" y="315" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="16" letter-spacing="2" fill="#FFF8EE">STUDIO ARC</text>
+        <text x="168" y="316" text-anchor="end" font-family="'Courier New', monospace" font-weight="700" font-size="17" letter-spacing="3" fill="#14110F">NO. 04</text>
+      </g>
+  </g>
+  
+</svg>

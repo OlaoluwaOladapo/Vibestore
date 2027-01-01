@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Coral cropped T-shirt with a smiley sun peeking out of the chest pocket">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#FF9B74"/><stop offset="0.52" stop-color="#FF7A4D"/><stop offset="1" stop-color="#E45F35"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="566" r="360" fill="#FFE9A8" opacity="0.6"/>
+  <ellipse cx="600" cy="876" rx="288" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#FFE066" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#FFE066" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#9ED8FF" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 500 292 Q 600 366 700 292 L 828 326 L 990 450 L 912 596 L 812 530 L 824 786 Q 600 834 376 786 L 388 530 L 288 596 L 210 450 L 372 326 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 402 560 Q 428 594 456 606 M 798 560 Q 772 594 744 606" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 886 556 L 936 480 M 314 556 L 264 480" fill="none" stroke="#14110F" stroke-opacity="0.16" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 404 768 Q 600 814 796 768" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 476 802 Q 600 822 724 802" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 292 Q 600 370 698 292 Q 600 336 502 292 Z" fill="#E45F35" opacity="0.72"/>
+    <path d="M 492 294 Q 600 382 708 294" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 298 Q 600 378 700 298" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 438)">
+        <text x="-8" y="18" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="72" fill="#14110F">pocket</text>
+        <text x="12" y="90" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="72" fill="#FFF8EE" stroke="#14110F" stroke-width="3">sunshine</text>
+        <g transform="translate(0 118)">
+          <g stroke="#14110F" stroke-width="7" stroke-linecap="round">
+            <path d="M -48 -34 L -64 -52"/>
+            <path d="M -24 -46 L -30 -70"/>
+            <path d="M 0 -50 L 0 -76"/>
+            <path d="M 24 -46 L 30 -70"/>
+            <path d="M 48 -34 L 64 -52"/>
+          </g>
+          <circle cx="0" cy="0" r="48" fill="#FFE066" stroke="#14110F" stroke-width="7"/>
+          <circle cx="-15" cy="-6" r="5" fill="#14110F"/>
+          <circle cx="15" cy="-6" r="5" fill="#14110F"/>
+          <path d="M -17 14 Q 0 32 17 14" fill="none" stroke="#14110F" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="-29" cy="10" r="6" fill="#FF7A4D" opacity="0.75"/>
+          <circle cx="29" cy="10" r="6" fill="#FF7A4D" opacity="0.75"/>
+          <path d="M -76 6 L 76 6 L 76 78 Q 76 114 38 114 L -38 114 Q -76 114 -76 78 Z" fill="#E85F34" stroke="#14110F" stroke-width="7" stroke-linejoin="round"/>
+          <path d="M -76 26 L 76 26" stroke="#14110F" stroke-width="5" stroke-dasharray="10 8" opacity="0.55"/>
+        </g>
+        <text x="0" y="262" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="15" letter-spacing="3" fill="#14110F">POCKET-SIZED GOOD MOOD</text>
+      </g>
+  </g>
+  
+</svg>

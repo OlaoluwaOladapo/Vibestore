@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Deep-plum T-shirt with an After Hours city skyline moon print">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#41337C"/><stop offset="0.52" stop-color="#2B2158"/><stop offset="1" stop-color="#1A143C"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="360" fill="#CDEBFF" opacity="0.6"/>
+  <ellipse cx="600" cy="992" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#9ED8FF" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#FF7A4D" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 502 292 Q 600 370 698 292 L 825 328 L 990 452 L 912 602 L 806 536 L 818 902 Q 600 952 382 902 L 394 536 L 288 602 L 210 452 L 375 328 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 406 566 Q 432 600 460 612 M 794 566 Q 768 600 740 612" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 886 562 L 936 486 M 314 562 L 264 486" fill="none" stroke="#14110F" stroke-opacity="0.16" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 410 880 Q 600 926 790 880" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 486 917 Q 600 934 714 917" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 292 Q 600 370 698 292 Q 600 336 502 292 Z" fill="#1A143C" opacity="0.72"/>
+    <path d="M 492 294 Q 600 382 708 294" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 298 Q 600 378 700 298" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 428)">
+        <clipPath id="moonClip"><circle cx="0" cy="52" r="68"/></clipPath>
+        <circle cx="0" cy="52" r="68" fill="#9ED8FF" stroke="#14110F" stroke-width="7"/>
+        <g clip-path="url(#moonClip)">
+          <g fill="#14110F">
+            <rect x="-76" y="86" width="26" height="48"/>
+            <rect x="-46" y="64" width="24" height="70"/>
+            <rect x="-18" y="92" width="30" height="42"/>
+            <rect x="16" y="72" width="24" height="62"/>
+            <rect x="44" y="88" width="30" height="46"/>
+          </g>
+          <g fill="#FFE066">
+            <rect x="-40" y="72" width="5" height="5"/><rect x="-31" y="84" width="5" height="5"/><rect x="-40" y="94" width="5" height="5"/>
+            <rect x="22" y="80" width="5" height="5"/><rect x="30" y="94" width="5" height="5"/><rect x="22" y="106" width="5" height="5"/>
+            <rect x="-8" y="100" width="5" height="5"/><rect x="52" y="96" width="5" height="5"/>
+          </g>
+        </g>
+        <path d="M -112.0 11.0 L -107.4 21.7 L -95.8 22.7 L -104.6 30.4 L -102.0 41.8 L -112.0 35.8 L -122.0 41.8 L -119.4 30.4 L -128.2 22.7 L -116.6 21.7 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M 112.0 61.0 L 115.5 69.2 L 124.4 70.0 L 117.7 75.8 L 119.6 84.5 L 112.0 80.0 L 104.4 84.5 L 106.3 75.8 L 99.6 70.0 L 108.5 69.2 Z" fill="#FFE066" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path transform="rotate(0 122 20)" d="M 122 5 Q 124.4 17.6 137 20 Q 124.4 22.4 122 35 Q 119.6 22.4 107 20 Q 119.6 17.6 122 5 Z" fill="#FFF8EE" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <path transform="rotate(0 -122 86)" d="M -122 73 Q -119.92 83.92 -109 86 Q -119.92 88.08 -122 99 Q -124.08 88.08 -135 86 Q -124.08 83.92 -122 73 Z" fill="#FFF8EE" stroke="#14110F" stroke-width="4" stroke-linejoin="round"/>
+        <text x="0" y="190" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="66" letter-spacing="1" fill="#FFF8EE">AFTER</text>
+        <text x="0" y="252" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="66" letter-spacing="1" fill="#FF7A4D">HOURS</text>
+      </g>
+  </g>
+  <rect x="0" y="0" width="1200" height="1200" fill="none"/>
+</svg>

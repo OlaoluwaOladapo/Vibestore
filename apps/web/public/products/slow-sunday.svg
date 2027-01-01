@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="Bone-white long-sleeve T-shirt with a coral setting sun and Slow Sunday print">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF9F6"/><stop offset="1" stop-color="#ECE6DC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.34" cy="0.24" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shirt" x1="0.06" y1="0" x2="0.94" y2="1">
+      <stop offset="0" stop-color="#FCF7EE"/><stop offset="0.52" stop-color="#F4EADB"/><stop offset="1" stop-color="#DFD0BA"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-130%" width="180%" height="360%"><feGaussianBlur stdDeviation="24"/></filter></defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <rect width="1200" height="1200" fill="url(#glow)"/>
+  <circle cx="600" cy="604" r="392" fill="#CDEBFF" opacity="0.6"/>
+  <ellipse cx="600" cy="986" rx="320" ry="30" fill="#2A2118" opacity="0.16" filter="url(#shadow)"/>
+  
+  <g>
+    <path transform="rotate(-8 178 238)" d="M 178 208 Q 182.8 233.2 208 238 Q 182.8 242.8 178 268 Q 173.2 242.8 148 238 Q 173.2 233.2 178 208 Z" fill="#FF7A4D" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M 1032.0 252.0 L 1040.1 270.8 L 1060.5 272.7 L 1045.1 286.3 L 1049.6 306.3 L 1032.0 295.8 L 1014.4 306.3 L 1018.9 286.3 L 1003.5 272.7 L 1023.9 270.8 Z" fill="#9ED8FF" stroke="#14110F" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="1036" cy="852" r="15" fill="#FF7A4D" stroke="#14110F" stroke-width="5"/>
+    <circle cx="164" cy="826" r="10" fill="#9ED8FF" stroke="#14110F" stroke-width="4"/>
+  </g>
+  <g>
+    
+    <path d="M 504 292 Q 600 368 696 292 L 812 330 L 958 560 L 1002 816 L 920 850 L 840 646 L 804 536 L 816 902 Q 600 950 384 902 L 396 536 L 360 646 L 280 850 L 198 816 L 242 560 L 388 330 Z" fill="url(#shirt)" stroke="#14110F" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M 410 566 Q 434 600 462 612 M 790 566 Q 766 600 738 612" fill="none" stroke="#14110F" stroke-opacity="0.17" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 988 794 L 930 824 M 212 794 L 270 824" fill="none" stroke="#14110F" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 892 790 L 818 612 M 308 790 L 382 612" fill="none" stroke="#14110F" stroke-opacity="0.12" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 414 882 Q 600 926 786 882" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 486 916 Q 600 934 714 916" fill="none" stroke="#14110F" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="10 9"/>
+    
+    <path d="M 502 292 Q 600 370 698 292 Q 600 336 502 292 Z" fill="#DFD0BA" opacity="0.72"/>
+    <path d="M 492 294 Q 600 382 708 294" fill="none" stroke="#14110F" stroke-opacity="0.32" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 500 298 Q 600 378 700 298" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="5" stroke-linecap="round"/>
+    
+      <g transform="translate(600 430)">
+        <text x="0" y="6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="76" fill="#14110F">Slow Sunday</text>
+        <g stroke="#14110F" stroke-width="7" stroke-linecap="round">
+          <path d="M 0 66 L 0 42"/>
+          <path d="M -78 88 L -96 70"/>
+          <path d="M 78 88 L 96 70"/>
+          <path d="M -104 152 L -132 152"/>
+          <path d="M 104 152 L 132 152"/>
+        </g>
+        <circle cx="0" cy="152" r="80" fill="#FF7A4D" stroke="#14110F" stroke-width="7"/>
+        <path d="M -74 150 H 74 M -62 180 H 62 M -34 116 H 34" stroke="#14110F" stroke-width="7" stroke-linecap="round"/>
+        <g transform="translate(-132 138)" fill="#9ED8FF" stroke="#14110F" stroke-width="6">
+          <path d="M -48 18 a 22 22 0 0 1 8 -42 a 30 30 0 0 1 56 -10 a 22 22 0 0 1 30 36 a 18 18 0 0 1 -8 16 Z"/>
+        </g>
+        <g transform="translate(132 196) scale(0.8)" fill="#FFF8EE" stroke="#14110F" stroke-width="6">
+          <path d="M -48 18 a 22 22 0 0 1 8 -42 a 30 30 0 0 1 56 -10 a 22 22 0 0 1 30 36 a 18 18 0 0 1 -8 16 Z"/>
+        </g>
+        <path d="M -136 244 Q -68 224 0 244 T 136 244" fill="none" stroke="#14110F" stroke-width="7" stroke-linecap="round"/>
+        <text x="0" y="284" text-anchor="middle" font-family="'Courier New', monospace" font-weight="700" font-size="16" letter-spacing="4" fill="#14110F">TAKE YOUR TIME</text>
+      </g>
+  </g>
+  
+</svg>
